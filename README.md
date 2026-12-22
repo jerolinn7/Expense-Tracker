@@ -47,3 +47,8 @@ CODTECH IT SOLUTIONS
 Project Name
 
 Expense Tracker (CSV/JSON)
+
+Output:
+
+<img width="868" height="1092" alt="IMG_20261223_013056" src="https://github.com/user-attachments/assets/33c70d2b-c38b-4366-90a7-e7990268f928" />
+<img width="1080" height="604" alt="IMG_20261223_013104" src="https://github.com/user-attachments/assets/d02bd167-8a3a-4de2-8aa0-78fb45cd88c2" />
